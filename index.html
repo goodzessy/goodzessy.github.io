@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#07090d" />
+    <title>vacnet.pages.dev</title>
+    <meta name="description" content="vacnet.pages.dev — site currently in work." />
+    <meta property="og:title" content="vacnet.pages.dev" />
+    <meta property="og:description" content="vacnet.pages.dev — site currently in work." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/assets/vacnet-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="ambient-backdrop" aria-hidden="true"></div>
+    <canvas id="snow-canvas" class="snow-canvas" aria-hidden="true"></canvas>
+
+    <main class="stage">
+      <section class="hero-lockup" aria-label="vacnet.pages.dev">
+        <div id="emblem-stage" class="emblem-stage">
+          <div id="emblem-glow" class="emblem-glow" aria-hidden="true"></div>
+          <div id="emblem-card" class="emblem-card">
+            <img
+              id="brand-logo"
+              class="brand-logo"
+              src="/assets/vacnet-logo.png"
+              alt="vacnet.pages.dev logo"
+              width="517"
+              height="494"
+              decoding="async"
+              draggable="false"
+            />
+            <svg
+              id="brand-logo-fallback"
+              class="brand-logo brand-logo-fallback"
+              viewBox="0 0 100 96"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+              hidden
+            >
+              <path
+                d="M12 22C28 12 40 9 50 9C60 9 72 12 88 22L82 54C78 72 64 84 50 90C36 84 22 72 18 54L12 22Z"
+                stroke="#FFFFFF"
+                stroke-width="4.5"
+                stroke-linejoin="round"
+              />
+              <path d="M31 28L50 70L69 28H57L50 45L43 28H31Z" fill="#FFFFFF" />
+              <circle cx="15" cy="44" r="7" fill="#FFFFFF" />
+              <circle cx="80" cy="68" r="7" fill="#FFFFFF" />
+            </svg>
+          </div>
+        </div>
+
+        <h1 class="status-title" aria-label="vacnet.pages.dev in work...">
+          <span class="domain-name">vacnet.pages.dev</span>
+          <span class="work-phrase"
+            >in work<span id="work-dots" class="work-dots" aria-hidden="true"
+              ><span class="dot">.</span><span class="dot">.</span><span class="dot">.</span></span
+            ></span
+          >
+        </h1>
+      </section>
+    </main>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
